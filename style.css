@@ -1,0 +1,43 @@
+/* Simple responsive style for the makeup parlour demo */
+:root{
+  --accent:#f5a623;
+  --dark:#222;
+  --muted:#666;
+  --max-width:1100px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Arial,Helvetica,sans-serif;margin:0;color:var(--dark);line-height:1.4}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+header.hero{background:linear-gradient(135deg,#fff 0%, #ffe7c6 100%);padding:1rem 0;border-bottom:4px solid rgba(0,0,0,0.03)}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{height:60px}
+.top-nav a{color:var(--dark);margin-left:12px;text-decoration:none;font-weight:600}
+.hero-content{padding:1.5rem 0;text-align:center}
+.hero-content h1{font-size:1.6rem;margin:0 0 .4rem}
+.lead{color:var(--muted);margin:0 0 1rem}
+.btn{display:inline-block;padding:10px 16px;border-radius:6px;text-decoration:none;background:#fff;border:1px solid rgba(0,0,0,0.08);color:var(--dark);margin-right:.6rem}
+.btn.primary{background:var(--accent);color:#fff;border:none}
+.services-section{background:#fff;padding:1.5rem 0}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.service{background:#faf7f5;padding:14px;border-radius:10px;border:1px solid rgba(0,0,0,0.03);text-align:center}
+.service img{width:64px;height:64px}
+.price{font-weight:700;color:var(--accent);margin:6px 0}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.gallery-item{width:100%;height:auto;border-radius:8px;cursor:pointer;border:1px solid rgba(0,0,0,0.06)}
+.offers, .testimonials{background:#fff;padding:1rem;margin-top:12px;border-radius:8px}
+.site-footer{background:#111;color:#fff;padding:12px 0;margin-top:20px}
+.site-footer a{color:#fff;text-decoration:none}
+.map-wrapper{margin-top:10px;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,0.06)}
+
+/* modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:1000}
+.modal[aria-hidden="false"]{display:flex}
+.modal-inner{max-width:90%;max-height:90%}
+.modal-inner img{max-width:100%;max-height:80vh;border-radius:8px}
+.modal-close{position:absolute;right:4%;top:8%;background:transparent;border:none;color:#fff;font-size:36px}
+
+/* responsive tweaks */
+@media (min-width:900px){
+  .hero-content h1{font-size:2rem}
+  .header-inner{padding:0 1rem}
+}

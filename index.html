@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Glamour Touch Makeup Studio — Demo</title>
+  <meta name="description" content="Glamour Touch Makeup Studio — professional makeup & beauty services in your neighborhood.">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautyMakeup Parlour",
+    "name": "Glamour Touch Makeup Studio",
+    "image": "images/photo1.svg",
+    "telephone": "+919876543210",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Demo Street",
+      "addressLocality": "Your City",
+      "postalCode": "000000",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Su 09:00-20:00",
+    "priceRange": "₹₹"
+  }
+  </script>
+</head>
+<body>
+  <header class="hero">
+    <div class="container header-inner">
+      <img src="images/logo.svg" alt="Glamour Touch Makeup Studio logo" class="logo">
+      <nav class="top-nav">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="hero-content container">
+      <h1>Look your best — local, trusted makeup & beauty services</h1>
+      <p class="lead">Bridal | Party | Party-makeup | Facials | Bridal Makeup — walk-ins welcome.</p>
+      <div class="hero-ctas">
+        <a class="btn primary" href="tel:+919876543210">Call: +91 98765 43210</a>
+        <a class="btn" id="waBtn" href="https://wa.me/919876543210?text=Hi%20I%20want%20to%20book%20a%20makeup%20appointment" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="container about">
+      <h2>About Glamour Touch Makeup Studio</h2>
+      <p>We are a neighbourhood makeup parlour offering professional makeup, makeup, and skin services with hygiene-first approach and experienced stylists.</p>
+      <div class="local-info">
+        <div><strong>Address:</strong> 123 Demo Street, Your City</div>
+        <div><strong>Hours:</strong> Mon–Sun 09:00–20:00</div>
+      </div>
+    </section>
+
+    <section id="services" class="container services-section">
+      <h2>Services & Pricing</h2>
+      <div class="services-grid">
+        <article class="service">
+          <img src="images/service-icon.svg" alt="">
+          <h3>Bridal Makeup</h3>
+          <p class="price">₹8,999</p>
+          <p>Full bridal package with trial, base, eye makeup, makeup styling and touch-ups.</p>
+        </article>
+        <article class="service">
+          <img src="images/service-icon.svg" alt="">
+          <h3>Party / Event Makeup</h3>
+          <p class="price">₹1,999</p>
+          <p>Makeup and styling for parties, shoots and special events.</p>
+        </article>
+        <article class="service">
+          <img src="images/service-icon.svg" alt="">
+          <h3>Facial</h3>
+          <p class="price">₹799</p>
+          <p>Cleansing and rejuvenating facials with premium products.</p>
+        </article>
+        <article class="service">
+          <img src="images/service-icon.svg" alt="">
+          <h3>Bridal Makeup & Styling</h3>
+          <p class="price">₹499</p>
+          <p>Men and women makeup services, blowouts, and styling.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="container gallery-section">
+      <h2>Gallery — before & after</h2>
+      <div class="gallery-grid">
+        <img src="images/photo1.svg" alt="Before After 1" class="gallery-item">
+        <img src="images/photo2.svg" alt="Before After 2" class="gallery-item">
+        <img src="images/photo3.svg" alt="Makeup Parlour Interior" class="gallery-item">
+      </div>
+    </section>
+
+    <section id="offers" class="container offers">
+      <h2>Current Offers</h2>
+      <ul>
+        <li>Wedding Season Special: Bridal package at ₹7,499 (limited slots)</li>
+        <li>Student Discount: 15% off on party makeup (show ID)</li>
+      </ul>
+    </section>
+
+    <section id="testimonials" class="container testimonials">
+      <h2>What clients say</h2>
+      <blockquote>"Best makeup I ever had — friendly staff and on-time service." — Priya R.</blockquote>
+      <blockquote>"Affordable and professional." — Aman S.</blockquote>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact & Booking</h2>
+      <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+      <p>WhatsApp: <a href="https://wa.me/919876543210" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+      <p>Email: <a href="mailto:localmakeup parlour@example.com">localmakeup parlour@example.com</a></p>
+
+      <div class="map-wrapper">
+        <!-- Replace the src with real Google Maps embed for exact address -->
+        <iframe
+          width="100%"
+          height="300"
+          frameborder="0"
+          src="https://www.google.com/maps?q=Your+City&output=embed"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Glamour Touch Makeup Studio — Demo. Made for presentation.</small>
+      <nav class="footer-nav">
+        <a href="#services">Services</a> · <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Gallery modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modalClose" class="modal-close" aria-label="Close">&times;</button>
+      <img id="modalImg" src="" alt="Gallery image">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
